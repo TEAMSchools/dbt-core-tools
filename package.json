@@ -308,7 +308,7 @@
     "@types/vscode": "^1.110.0",
     "@vscode/test-electron": "^2.5.2",
     "@vscode/vsce": "^3.7.1",
-    "esbuild": "^0.28.0",
+    "esbuild": "^0.28.1",
     "mocha": "^11.7.5",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.2"
